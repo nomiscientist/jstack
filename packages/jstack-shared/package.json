@@ -7,7 +7,7 @@
   "types": "dist/index.d.ts",
   "type": "module",
   "scripts": {
-    "build": "tsup"
+    "build": "node init && tsup"
   },
   "exports": {
     "./package.json": "./package.json",

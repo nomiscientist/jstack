@@ -14,9 +14,9 @@
     "create-jstack-app": "./dist/index.js"
   },
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
-    "start": "node dist/index.js",
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch",
+    "start": "node init && node dist/index.js",
     "copy-base-template": "tsx scripts/copy-base-template.ts"
   },
   "keywords": [],

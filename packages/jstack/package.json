@@ -59,7 +59,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsup"
+    "build": "node init && tsup"
   },
   "type": "module",
   "types": "dist/server/index.d.ts",
